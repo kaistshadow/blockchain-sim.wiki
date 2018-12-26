@@ -1,6 +1,6 @@
 Welcome to the blockchain-sim (BLEEP) wiki!
 
- BLEEP (BLockchain Emulation and Evaluation Platform) is blockchain development and testing platform with hierarchical layers consisting of modular configurable components.
+ BLEEP (BLockchain Emulation and Evaluation Platform) is blockchain development and testing platform with hierarchical layers consisting of modular & configurable components.
  BLEEP allows users to develop their own blockchains and evaluate various aspects of the implementation with a set of predefined blockchain configurations. 
 
 This wiki contains important information about using the BLEEP 
