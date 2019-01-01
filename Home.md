@@ -10,9 +10,9 @@ This wiki includes the descriptions of [BLEEP architecture](https://github.com/k
 
 
 # AS-IS (현재 프로젝트 구현 사항)
-- Simple blockchain implementation (PoW)
+- Simple blockchain implementation & source code (PoW-based)
 - Modular component implementations (p2p network module, consensus module, transaction pool, ledger management, etc)
-- Instant test of blockchain for 1000-node scale on single host machine
+- Instant test of blockchain for 1000-node scale on a single host machine
 - Configurable options for blockchain experiments (# of nodes, simulation time, # of injected transactions, Average mining time, std-dev of mining time)
 - Easy-to-configure interface (web front-end)
 
