@@ -9,7 +9,8 @@ This wiki introduces how we organize the BLEEP for such standardized development
 This wiki includes the descriptions of [BLEEP architecture](https://github.com/kaistshadow/blockchain-sim/wiki/1.-BLEEP-Architecture), [the list of the developed blockchain components in BLEEP](https://github.com/kaistshadow/blockchain-sim/wiki/2.-Blockchain-Components), [how to develop your own blockchain components using BLEEP](https://github.com/kaistshadow/blockchain-sim/wiki/2.-Develop-Blockchain), [how to evaluate the blockchain with BLEEP](https://github.com/kaistshadow/blockchain-sim/wiki/3.-Evaluate-Blockchain), etc.
 
 
-# AS-IS
+# AS-IS (현재 프로젝트 구현 사항)
+- Simple Modular components for blockchain (p2p network module, consensus module)
 
-# TO-BE
+# TO-BE (향후 프로젝트 구현 예정 사항)
 
