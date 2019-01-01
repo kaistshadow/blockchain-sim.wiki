@@ -19,19 +19,28 @@ This wiki includes the descriptions of [BLEEP architecture](https://github.com/k
 
 
 # TO-BE (향후 프로젝트 구현 예정 사항)
-* Brief timeline
+
 [[https://github.com/kaistshadow/blockchain-sim/blob/master/doc/images/timeline.png]]
-* 1st Phase : BLEEP for education
-> Simple blockchain benchmarks
-> Modular components & skeleton code for building blockchain components
-> Simple evaluation metrics for blockchain
-> Course labs
 
-* 2nd Phase : BLEEP for developer
->
+### 1st Phase : BLEEP for education (flexibility, benchmarks)
+* Simple blockchain benchmarks
+* Modular components & skeleton code for building blockchain components
+* Simple evaluation metrics for blockchain
+* Course labs
 
-* 3rd Phase : BLEEP for state-of-the-art blockchain evaluation
-- WBS
+### 2nd Phase : BLEEP for developer (More benchmarks, optimization, debugging, reality)
+* Network event benchmarks
+* File storage optimization
+* Developer-friendly debugging facilities
+* Comparison with amazon results
+* Distributed shadow experiments
+
+### 3rd Phase : BLEEP for state-of-the-art blockchain evaluation 
+* Build interface for benchmarks
+* Build interface for logging & result analysis
+* Support for language-free binary
+* Listing & Categorization for syscall/lib support
+* Adoptation for Bitcoin, Ethereum, etc
+
+### WBS
 [[https://github.com/kaistshadow/blockchain-sim/blob/master/doc/images/WBS.png]]
-
-
