@@ -17,9 +17,11 @@ This wiki includes the descriptions of [BLEEP architecture](https://github.com/k
 - Configurable options for blockchain experiments (# of nodes, simulation time, # of injected transactions, Average mining time, std-dev of mining time)
 - Easy-to-configure interface (web front-end)
 
-# TO-BE (향후 프로젝트 구현 예정 사항)
 
-***dddsdf
-***
+# TO-BE (향후 프로젝트 구현 예정 사항)
+- timeline
+
+- WBS
+
 
 
