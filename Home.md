@@ -14,11 +14,11 @@ When you are using a BLEEP, you only need to focus on the interesting components
 
 위의 모듈들을 이용해, BLEEP user 는 자신만의 블록체인 어플리케이션을 쉽게 개발할 수 있으며, BLEEP 이 제공하는 테스트 프레임워크에서 쉽게 구현물을 동작시키고 결과를 시각화하여 확인할 수 있다.
 
-Moreover, you can easily contribute to BLEEP by implementing new modular components of the blockchain (e.g. new gossip module, new consensus module, etc). 이를 위해 BLEEP은 개발자들이 자신만의 모듈을 개발할 수 있도록 모듈 인터페이스를 제공한다. 제공하는 모듈 인터페이스를 통해 개발된 모듈들은 다른 BLEEP user 들도 누구나 쉽게 개발 모듈로서 사용할 수 있게 된다. 이를 통해 개발자들이 자신이 직접 개발한 모듈을 다른 사람들과 서로 공유할 수 있게 된다. (아직은 이러한 모듈 인터페이스에 대한 design 만 구상되었고, 이를 위한 실제 아키텍쳐 구현은 더 해야하는 상황. 따라서, 현재 BLEEP user들은 우리가 제공하는 MainEventModule 이라는 단 하나의 네트워크 모듈만 사용할 수 있다. 또한, 만일 새로운 모듈을 개발하고 싶을 경우, MainEventModule을 수정하여 개발해야 한다.)
+Moreover, you can easily contribute to BLEEP by implementing new modular components of the blockchain (e.g. new gossip module, new consensus module, etc). 이를 위해 BLEEP은 개발자들이 자신만의 모듈을 개발할 수 있도록 모듈 인터페이스를 제공한다. 제공하는 모듈 인터페이스를 통해 개발된 모듈들은 다른 BLEEP user 들도 누구나 쉽게 개발 모듈로서 사용할 수 있게 된다. 이를 통해 개발자들이 자신이 직접 개발한 모듈을 다른 사람들과 서로 공유할 수 있게 된다. (아직은 이러한 모듈 인터페이스에 대한 design 만 구상되었고, 이를 위한 실제 아키텍쳐 구현은 더 해야하는 상황. 따라서, 현재 BLEEP user들은 우리가 제공하는 모듈들만 사용할 수 있다. 만일 새로운 모듈을 개발하고 싶을 경우, 별도 소스 directory 를 구성한 뒤, 우리가 제공하는 모듈들을 상속받아 개발하는 것을 권장한다. asynchronous API 를 구현하고 싶을 경우에는 제공하는 MainEventManager 모듈을 copy&paste 하여 수정하는 것을 권장한다. )
 
 This wiki introduces how we organize the BLEEP for such standardized development & testing of the various blockchain components. 
 
-이 위키는 우선, 사용자가 BLEEP 을 이용해 어떻게 어플리케이션을 개발하고 테스트하는지에 대해 간단한 [예제]를 들어 설명할 것이다. 이를 위해 우리는 우리가 현재 제공하는 MainEventModule 이라는 네트워크 모듈을 이용해 어떻게 쉽게 네트워크 기능을 구현하고 테스트해 볼 수 있는지에 대해 step-by-step 으로 설명할 것이다. (https://github.com/kaistshadow/blockchain-sim/wiki/1.-Tutorial-:-Developing-a-simple-network-application-using-BLEEP)
+이 위키는 우선, 사용자가 BLEEP 을 이용해 어떻게 어플리케이션을 개발하고 테스트하는지에 대해 간단한 [예제]를 들어 설명할 것이다. 이를 위해 우리가 현재 제공하는 MainEventModule 이라는 네트워크 모듈을 이용해 어떻게 쉽게 네트워크 기능을 구현하고 테스트해 볼 수 있는지에 대해 step-by-step 으로 설명할 것이다. (https://github.com/kaistshadow/blockchain-sim/wiki/1.-Tutorial-:-Developing-a-simple-network-application-using-BLEEP)
 또한, BLEEP 이 제공하는 모듈들에 대한 API 문서 역시 제공한다. (https://github.com/kaistshadow/blockchain-sim/wiki/2.-libBLEEP-API)
 
 또한 아래와 같이 old version BLEEP 에 대한 문서도 존재한다. (제대로 업데이트 안되어 있음)
