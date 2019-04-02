@@ -11,6 +11,7 @@ When you are using a BLEEP, you only need to focus on the interesting components
 * 네트워크를 구성하는 peer 들의 identification 을 위한 PeerId 모듈 
 * 네트워크를 구성하는 peer 간의 통신을 다루기 위한 MainEventManager 모듈
 * 네트워크를 통해 전송하는 메시지를 추상화 시킨 Message 모듈
+
 위의 모듈들을 이용해, BLEEP user 는 자신만의 블록체인 어플리케이션을 쉽게 개발할 수 있으며, BLEEP 이 제공하는 테스트 프레임워크에서 쉽게 구현물을 동작시키고 결과를 시각화하여 확인할 수 있다.
 
 Moreover, you can easily contribute to BLEEP by implementing new modular components of the blockchain (e.g. new gossip module, new consensus module, etc). 이를 위해 BLEEP은 개발자들이 자신만의 모듈을 개발할 수 있도록 모듈 인터페이스를 제공한다. 제공하는 모듈 인터페이스를 통해 개발된 모듈들은 다른 BLEEP user 들도 누구나 쉽게 개발 모듈로서 사용할 수 있게 된다. 이를 통해 개발자들이 자신이 직접 개발한 모듈을 다른 사람들과 서로 공유할 수 있게 된다. (아직은 이러한 모듈 인터페이스에 대한 design 만 구상되었고, 이를 위한 실제 아키텍쳐 구현은 더 해야하는 상황. 따라서, 현재 BLEEP user들은 우리가 제공하는 MainEventModule 이라는 단 하나의 네트워크 모듈만 사용할 수 있다. 또한, 만일 새로운 모듈을 개발하고 싶을 경우, MainEventModule을 수정하여 개발해야 한다.)
