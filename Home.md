@@ -1,7 +1,7 @@
 Welcome to the blockchain-sim (BLEEP) wiki!
 
  BLEEP (BLockchain Emulation and Evaluation Platform) is blockchain development and testing platform with hierarchical layers consisting of modular & configurable components.
- BLEEP allows users to develop their own blockchains and evaluate various aspects of the implementation with a set of predefined blockchain configurations. 
+ BLEEP allows users to develop their own blockchains and evaluate various aspects of the implementation with a set of predefined blockchain configurations (현재 '테스트를 위한 predefined blockchain configuration', 즉, 블록체인 벤치마크는 현재 디자인만 구상한 상황이며, 아직 구현되어 있지는 않은 상황이다). 
 
 When you are using a BLEEP, you only need to focus on the interesting components of the blockchain instead of developing a blockchain from the scratch. (For example, you can develop your Consensus algorithm without considering the remaining parts such as Gossip protocol, etc.) User can seamlessly leverage other parts of the blockchain offered by BLEEP. In this way, BLEEP offers a standardized way of developing blockchain components and comparing them with different implementations.
 
