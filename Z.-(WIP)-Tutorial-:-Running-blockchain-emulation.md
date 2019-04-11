@@ -94,7 +94,7 @@ make install
 어플리케이션 컴파일 및 설치가 완료되었다면, 
 아래와 같이 실험을 위한 설정파일을 `shadow` 명령어에 넘겨주면 실험이 시작된다.
 우리가 사용하는 Shadow simulator는 시뮬레이션을 설정하기 위해 xml파일을 사용한다.
-우리는 xml을 통해 시뮬레이션에서 동작시킬 application들에 대한 세팅을 할 수 있다. 이 예제에서는 우리가 미리 구현해놓은 `rc1-eventloop.xml`을 사용할 것이다. 자세한 xml 설정 방법은 [shadow wiki](https://github.com/shadow/shadow/wiki/3.1-Shadow-Config)를 참고하도록 하자.
+우리는 xml을 통해 시뮬레이션에서 동작시킬 application들에 대한 세팅을 할 수 있다. 이 예제에서는 위에서 설치한 어플리케이션들을 동작시키도록 미리 작성해놓은 설정파일을 (rc1-eventloop.xml) 사용할 것이다. 자세한 xml 설정 방법은 [shadow wiki](https://github.com/shadow/shadow/wiki/3.1-Shadow-Config)를 참고하도록 하자.
 ```
 cd ../../BLEEPeval
 shadow -d rc1-eventloop-datadir config-examples/rc1-eventloop.xml
