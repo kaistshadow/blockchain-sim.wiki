@@ -31,13 +31,17 @@ sudo apt-get install -y gcc g++ libglib2.0-0 libglib2.0-dev libigraph0v5 libigra
 
 # Compile BLEEP emulator (shadow)
 
+우선, BLEEP 저장소를 clone하지 않았다면 아래와 같이 다운받도록 한다.
+```bash
+git clone https://github.com/kaistshadow/blockchain-sim
+cd blockchain-sim
+```
+
 BLEEP은 blockchain의 simulation을 위해 [shadow open-source simulator](https://github.com/shadow/shadow) 의 [수정된 버젼](https://github.com/kaistshadow/shadow)을 submodule로 포함하고 있다. 
 
 이 submodule을 컴파일하기 위해서는 아래와 같은 명령어를 사용한다.
 
 ```bash
-git clone https://github.com/kaistshadow/blockchain-sim
-cd blockchain-sim
 git submodule init
 git submodule update
 mkdir shadow/build
