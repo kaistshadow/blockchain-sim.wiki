@@ -10,9 +10,6 @@ BLEEP은 blockchain application 을 쉽게 동작시켜볼 수 있도록 네트�
   + gcc, gcc-c++
   + cmake (version >= 3.0)
   + make
-  + boost
-  + libev
-  + python 2, pyelftools (python module)
   + glib (version >= 2.32.0) (*)
   + igraph (version >= 0.5.4)
   + xz-utils
@@ -26,11 +23,26 @@ tar xaf glib-2.42.1.tar.xz
 cd glib-2.42.1; ./configure --prefix=/home/${USER}/.shadow; make; make install
 ```
 
-
-
 Ubuntu renamed libigraph0 to libigraph0v5 sometime between 14.04 and 16.04. Therefore when using a version of Ubuntu older than 16.04, you should replace `libigraph0v5` with `libigraph0`.
 
 ```bash
-sudo apt-get install -y gcc g++ cmake make libboost-all-dev libev-dev
+sudo apt-get install -y gcc g++ libglib2.0-0 libglib2.0-dev libigraph0v5 libigraph0-dev cmake make xz-utils libc-dbg libffi-dev
 ```
+
+# Compile BLEEP emulator (shadow)
+
+BLEEP은 blockchain의 simulation을 위해 [shadow open-source simulator](https://github.com/shadow/shadow) 의 [수정된 버젼](https://github.com/kaistshadow/shadow)을 submodule로 포함하고 있다. 
+
+이 submodule을 컴파일하기 위해서는 아래와 같은 명령어를 사용한다.
+
+```bash
+git clone https://github.com/kaistshadow/blockchain-sim
+cd blockchain-sim
+git submodule init
+git submodule update
+mkdir shadow/build
+cd shadow/build
+cmake ..
+make
+``
 
