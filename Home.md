@@ -14,6 +14,18 @@ Welcome to the blockchain-sim (BLEEP) wiki!
 
 위의 모듈들을 이용해, BLEEP user 는 자신만의 블록체인 어플리케이션을 쉽게 개발할 수 있으며, BLEEP 이 제공하는 테스트 프레임워크에서 쉽게 구현물을 동작시키고 결과를 시각화하여 확인할 수 있다.
 
+# Easy installation
+BLEEP은 빠른 설치를 위해 파이썬 스크립트를 제공한다.  
+아래의 명령어로 저장소를 다운로드받고 필요한 모든 컴포넌트들을 쉽게 설치할 수 있다.
+
+```bash
+git clone https://github.com/kaistshadow/blockchain-sim
+cd blockchain-sim
+python setup.py --install
+```
+
+우리는 Ubuntu 14.04.05 LTS. 와 Ubuntu 16.04 LTS. 에서 BLEEP이 제대로 동작하는 것을 확인하였다.
+
 # Tutorials
 
 Setup and Usage Instructions of BLEEP library : 
