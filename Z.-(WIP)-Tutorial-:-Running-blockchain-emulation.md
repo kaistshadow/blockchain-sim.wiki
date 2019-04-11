@@ -46,3 +46,26 @@ cmake ..
 make
 ```
 
+# Install BLEEP emulator (shadow)
+
+```bash
+make install
+```
+
+`make install`을 수행하면 `~/.shadow/` 디렉토리에 컴파일된 BLEEP emulator(shadow)가 설치된다.
+
+설치된 emulator(shadow)의 path를 아래와 같이 export한다.
+```bash
+echo "export PATH=$PATH:/home/${USER}/.shadow/bin" >> /home/${USER}/.bashrc
+source /home/${USER}/.bashrc
+```
+
+설치가 잘 진행되었다면, 아래의 명령어를 통해 shadow version 을 확인할 수 있다.
+```
+shadow --version
+```
+실행 결과는 아래와 같다
+```
+Shadow 2019-04-01 (built 2019-04-01) running GLib v2.42.1 and IGraph v0.7.1
+For more information, visit https://shadow.github.io or https://github.com/shadow
+```
