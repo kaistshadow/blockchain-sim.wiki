@@ -99,5 +99,5 @@ shadow -d rc1-eventloop-datadir config-examples/rc1-eventloop.xml
 
 명령어가 실행되면 shadow가 실행로그를 출력하게 되며, 이 중에 아래와 같은 메시지가 있을 경우, 실험이 무사히 진행된 것이다.
 ```
-simulation was shut down cleanly, returning code 0
+** Stopping Shadow, returning code 0 (success)
 ```
