@@ -69,3 +69,35 @@ shadow --version
 Shadow 2019-04-01 (built 2019-04-01) running GLib v2.42.1 and IGraph v0.7.1
 For more information, visit https://shadow.github.io or https://github.com/shadow
 ```
+
+# Running BLEEP emulator (shadow) with example
+
+#### Required:
++ 어플리케이션 (shadow-plugin)의 compile 및 install
+
+우선 예제로 동작시킬 어플리케이션을 컴파일하고 설치하도록 하자.
+```
+cd ../../BLEEPapp
+mkdir build
+cd build
+cmake ..
+make install
+```
+컴파일된 어플리케이션들은 `make install` 명령어를 통해, 시뮬레이터가 인식할 수 있는 plugin형태로 `~/.bleep/plugins` 디렉토리에 설치된다. 
+어플리케이션 컴파일 및 설치에 대한 자세한 내용은 [tutorial 링크](https://github.com/kaistshadow/blockchain-sim/wiki/Z.-(WIP)-Tutorial-:-Blockchain-application-development)를 참고하자.
+
+
+어플리케이션 컴파일 및 설치가 완료되었다면, 
+아래와 같이 실험을 위한 설정파일을 `shadow` 명령어에 넘겨주면 실험이 시작된다.
+우리가 사용하는 Shadow simulator는 시뮬레이션을 설정하기 위해 xml파일을 사용한다.
+우리는 xml을 통해 시뮬레이션에서 동작시킬 application들에 대한 세팅을 할 수 있다. 이 예제에서는 우리가 미리 구현해놓은 `rc1-eventloop.xml`을 사용할 것이다. 자세한 xml 설정 방법은 [shadow wiki](https://github.com/shadow/shadow/wiki/3.1-Shadow-Config)를 참고하도록 하자.
+```
+cd ../../BLEEPeval
+shadow -d rc1-eventloop-datadir config-examples/rc1-eventloop.xml
+```
+위의 명령어는 `-d` 옵션을 통해 shadow 시뮬레이션 결과를 저장할 위치를 `rc1-eventloop-datadir`로 설정한 것이다. 시뮬레이션동안 각 노드에서 stdout, stderr 으로 출력한 내용들은 `rc1-eventloop-datadir/hosts` 디렉토리에 log파일로 저장된다. 
+
+명령어가 실행되면 shadow가 실행로그를 출력하게 되며, 이 중에 아래와 같은 메시지가 있을 경우, 실험이 무사히 진행된 것이다.
+```
+simulation was shut down cleanly, returning code 0
+```
