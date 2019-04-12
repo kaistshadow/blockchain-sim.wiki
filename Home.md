@@ -14,6 +14,22 @@ Welcome to the blockchain-sim (BLEEP) wiki!
 
 위의 모듈들을 이용해, BLEEP user 는 자신만의 블록체인 어플리케이션을 쉽게 개발할 수 있으며, BLEEP 이 제공하는 테스트 프레임워크에서 쉽게 구현물을 동작시키고 결과를 시각화하여 확인할 수 있다.
 
+BLEEP 프로젝트는 크게 4개의 컴포넌트로 구성되며, 이를 위해 4개의 subdirectory가 존재한다.
+
+BLEEPapp (Blockchain Application) :
+* [https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPapp](https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPapp)
+
+BLEEPlib (Blockchain Library) : 
+* [https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPlib](https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPlib)
+
+shadow (Blockchain Emulator/Simulator) : 
+* [https://github.com/kaistshadow/blockchain-sim/tree/master/shadow](https://github.com/kaistshadow/blockchain-sim/tree/master/shadow)
+
+BLEEPeval (Blockchain Evaluation) : 
+* [https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPeval](https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPeval)
+
+
+
 # Easy installation
 BLEEP은 빠른 설치를 위해 파이썬 스크립트를 제공한다.  
 아래의 명령어로 저장소를 다운로드받고 필요한 모든 컴포넌트들을 쉽게 설치할 수 있다.
