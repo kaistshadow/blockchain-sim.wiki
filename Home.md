@@ -54,7 +54,7 @@ Setup and Usage Instructions of Blockchain evaluation :
 * [https://github.com/kaistshadow/blockchain-sim/wiki/1.3-Tutorial-:-Blockchain-evaluation](https://github.com/kaistshadow/blockchain-sim/wiki/1.3-Tutorial-:-Blockchain-evaluation)
 
 Developing & testing a simple bitcoin using BLEEP: 
-* [https://github.com/kaistshadow/blockchain-sim/wiki/1.4-Tutorial-:-Simple-bitcoin-example] (https://github.com/kaistshadow/blockchain-sim/wiki/1.4-Tutorial-:-Simple-bitcoin-example)
+* [https://github.com/kaistshadow/blockchain-sim/wiki/1.4-Tutorial-:-Simple-bitcoin-example](https://github.com/kaistshadow/blockchain-sim/wiki/1.4-Tutorial-:-Simple-bitcoin-example)
 
 # API documentation
 
