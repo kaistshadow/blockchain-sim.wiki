@@ -9,8 +9,10 @@ Welcome to the blockchain-sim (BLEEP) wiki!
 * Transaction 을 추상화 시킨 Transaction 모듈과, Transaction 을 하나의 pool 로 관리하기 위한 TxPool 모듈
 * Block 을 추상화 시킨 Block 모듈과 이를 Blockchain 형태로 관리하기 위한 LedgerManager 모듈
 * 네트워크를 구성하는 peer 들의 identification 을 위한 PeerId 모듈 
-* 네트워크를 구성하는 peer 간의 통신을 다루기 위한 MainEventManager 모듈
 * 네트워크를 통해 전송하는 메시지를 추상화 시킨 Message 모듈
+* 네트워크를 구성하는 peer 간의 통신을 다루기 위한 BasicNetwork모듈(BasicNetworkModule)
+* POW 의 핵심 API를 위한 POW모듈(POWModule)
+* Asynchronous한 event 들을 다루기 위한 MainEventManager 모듈
 
 위의 모듈들을 이용해, BLEEP user 는 자신만의 블록체인 어플리케이션을 쉽게 개발할 수 있으며, BLEEP 이 제공하는 테스트 프레임워크에서 쉽게 구현물을 동작시키고 결과를 시각화하여 확인할 수 있다.
 
