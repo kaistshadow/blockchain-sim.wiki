@@ -1,6 +1,7 @@
-# Installing dependencies
 BLEEP needs a Ubuntu Linux. 
 We confirmed that BLEEP works well in Ubuntu 14.04.05 LTS. and Ubuntu 16.04 LTS.
+
+# Installing dependencies
 
 #### Required:
   + gcc, gcc-c++
