@@ -42,7 +42,12 @@ cd blockchain-sim
 python setup.py --install
 ```
 
-우리는 Ubuntu 14.04.05 LTS. 와 Ubuntu 16.04 LTS. 에서 BLEEP이 제대로 동작하는 것을 확인하였다.
+또한 아래와 같이 테스트를 할 수 있다.
+```bash
+python setup.py --test
+```
+
+우리는 Ubuntu 16.04 LTS. 와 Ubuntu 18.04 LTS, Ubuntu 19.10에서 BLEEP이 제대로 동작하는 것을 확인하였다.
 
 # Tutorials
 
