@@ -43,6 +43,7 @@ BLEEP의 블록체인 테스트 프레임워크는 아래의 기능들을 제공
 BLEEP을 이용하기 위해서는 우선 아래의 명령어로 컴파일을 한다.
 ```bash
 git clone https://github.com/kaistshadow/blockchain-sim
+git submodule update --init
 mkdir build
 cd build
 cmake -DCMAKE_BUILD_TYPE=Release ..
