@@ -2,6 +2,9 @@ Welcome to the blockchain-sim (BLEEP) wiki!
 
 # Overview
  BLEEP (BLockchain Emulation and Evaluation Platform) is blockchain development and testing platform with hierarchical layers consisting of modular & configurable components. 
+ BLEEP enables blockchain developers to test and evaluate their blockchain in a scalable fashion. BLEEP suggests pluggable interfaces so that the blockchain developers can seamlessly plug their blockchain into our testing environments.
+
+ We will offer throughput/latency evaluation for consensus algorithm, vulnerability analysis for P2P protocol (such as well known Eclipse attack or a state-of-the-art P2P attack called EREBUS), and many more in the future.
 
 BLEEP 프로젝트는 크게 3개의 컴포넌트로 구성되며, 이를 위해 3개의 subdirectory가 존재한다.
 
