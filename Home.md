@@ -1,6 +1,6 @@
-# The Shadow Simulator Documentation
+# BLEEP Documentation
 
-The docs contain important information about installing and using the Shadow discrete event network simulator. Please [open an issue](https://github.com/shadow/shadow/issues/new/choose) if you notice something out of date, or fix it yourself if you can.
+The docs contain important information about installing and using the BLEEP. Please [open an issue](https://github.com/shadow/shadow/issues/new/choose) if you notice something out of date, or fix it yourself if you can.
 
  * The Shadow simulator
    * [Design Overview](0-Design-Overview.md)
