@@ -21,11 +21,12 @@ The docs contain important information about installing and using the BLEEP. Ple
      * [Erebus Attack](pull-requests.md)
      * [Eclipse Attack](pull-requests.md)
    * [Performance Test](CONTRIBUTING.md)
-
-
-
-## Plug-in Info:
-
-TGen: https://github.com/shadow/tgen  
-Tor: https://github.com/shadow/shadow-plugin-tor/wiki  
-Bitcoin: https://github.com/shadow/shadow-plugin-bitcoin/wiki
+     * [Plugins](pull-requests.md)
+     * [TPS](pull-requests.md)
+     * [Latency](pull-requests.md)
+ * BLEEP Regression Test
+ * BLEEP Libraries
+   * [P2P Network](pull-requests.md)
+   * [Consensus Algorithm](pull-requests.md)
+   * [Utility](pull-requests.md)
+ * Developer Guide (with CLion IDE)
