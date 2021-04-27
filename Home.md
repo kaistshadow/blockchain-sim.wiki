@@ -1,4 +1,4 @@
-# BLEEP Documentation
+# The BLEEP Documentation
 
 The docs contain important information about installing and using the BLEEP. Please [open an issue](https://github.com/kaistshadow/blockchain-sim/issues/new/choose) if you notice something out of date, or fix it yourself if you can.
 
