@@ -4,8 +4,8 @@ The docs contain important information about installing and using the BLEEP. Ple
 
  * The BLEEP Introduction 
    * [Design Overview](0-Design-Overview.md)
-   * [Installation and Setup](1-Installation-and-Setup.md)
    * [Background](2-Getting-Started-Tutorial.md)
+   * [Installation and Setup](1-Installation-and-Setup.md)
    * [Getting started Tutorial](4-Notes-and-FAQs.md)
  * The BLEEP Emulation
    * [Scenarios and Examples](CONTRIBUTING.md)
