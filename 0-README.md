@@ -14,6 +14,9 @@ BLEEPlib (Blockchain Library) :
 shadow (Blockchain Emulator/Simulator) : 
 * [https://github.com/kaistshadow/blockchain-sim/tree/master/shadow](https://github.com/kaistshadow/shadow)
 
+BLEEPemul (Blockchain Emulation) : 
+* [https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPemul](https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPemul)
+
 BLEEPeval (Blockchain Evaluation) : 
 * [https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPeval](https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPeval)
 
