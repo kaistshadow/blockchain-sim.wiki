@@ -6,7 +6,7 @@ Welcome to the blockchain-sim (BLEEP) wiki!
 
  We will offer throughput/latency evaluation for consensus algorithm, vulnerability analysis for P2P protocol (such as well known Eclipse attack or a state-of-the-art P2P attack called EREBUS), and many more in the future.
 
-BLEEP 프로젝트는 크게 3개의 컴포넌트로 구성되며, 이를 위해 3개의 subdirectory가 존재한다.
+BLEEP 프로젝트는 크게 4개의 컴포넌트로 구성되며, 이를 위해 4개의 subdirectory가 존재한다.
 
 BLEEPlib (Blockchain Library) : 
 * [https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPlib](https://github.com/kaistshadow/blockchain-sim/tree/master/BLEEPlib)
@@ -34,9 +34,19 @@ BLEEP 은 블록체인의 구현을 위해 BLEEP library(BLEEPlib)를 제공하�
 
 위의 모듈들을 이용해, BLEEP user 는 블록체인 어플리케이션을 쉽게 개발할 수 있으며, BLEEP 이 제공하는 테스트 프레임워크에서 쉽게 구현물을 동작시키고 결과를 시각화하여 확인할 수 있다.
 
+# Blockchain emulation(testing) platform 
+
+BLEEP은 임의의 블록체인 프로그램의 동작을 에뮬레이션할 수 있는 테스트 프레임워크를 제공한다. (이는 위에서 설명한 블록체인 개발 프레임워크와는 독립적이다.)
+BLEEP을 이용해, 블록체인 개발자들은 자신들이 개발한 혹은 사용하고자하는 임의의 블록체인에 대하여 블록체인의 채굴, 트랜잭션 생성 및 전파 등을 테스트할 수 있다. 
+BLEEP의 블록체인 테스트 프레임워크는 아래의 기능들을 제공하는 것을 목적으로 한다.
+* 1\~10개의 노드로 이루어진 소규모 블록체인 네트워크부터 1000\~10000개의 노드로 이루어진 대규모 네트워크까지 하나의 플랫폼 상에서 동작시키는 기능
+* 블록체인(비트코인) 노드에게 채굴 등의 메시지를 보내는 RPC 노드 지원 
+* 블록체인(비트코인) 노드의 채굴, 트랜잭션 등의 동작을 모니터링하는 노드 지원
+* 블록체인(비트코인) 에뮬레이션을 동작을 지원(노드 개수, 시뮬레이션 시간, 마이닝 방법, 난이도, 트랜잭션 생성 유무 등)하는 스크립트 코드 지원 
+
 # Blockchain evaluation(testing) platform 
 
-BLEEP은 임의의 블록체인 프로그램을 테스트할 수 있는 테스트 프레임워크를 제공한다. (이는 위에서 설명한 블록체인 개발 프레임워크와는 독립적이다.)
+BLEEP은 임의의 블록체인 프로그램의 동작을 평가하기 위한 테스트 프레임워크를 제공한다. (이는 위에서 설명한 블록체인 개발 프레임워크와는 독립적이다.)
 BLEEP을 이용해, 블록체인 개발자들은 자신들이 개발한 혹은 사용하고자하는 임의의 블록체인에 대하여 블록체인의 성능, 안전성, 보안성 등을 테스트할 수 있다. 
 BLEEP의 블록체인 테스트 프레임워크는 아래의 기능들을 제공하는 것을 목적으로 한다.
 * 1\~10개의 노드로 이루어진 소규모 블록체인 네트워크부터 1000\~10000개의 노드로 이루어진 대규모 네트워크까지 하나의 플랫폼 상에서 동작시키는 기능
