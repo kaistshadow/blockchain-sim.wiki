@@ -8,17 +8,17 @@ The docs contain important information about installing and using the BLEEP. Ple
    * [Installation and Setup](1-Installation-and-Setup.md)
  * The BLEEP Emulation
    * [Scenarios and Examples](CONTRIBUTING.md)
-   * [Emulation for Scalability Testing](CONTRIBUTING.md)
+   * Emulation for Scalability Testing
      * [Storage Sharing](coding-style.md)
      * [Memory Sharing](pull-requests.md)
      * [GUI](pull-requests.md)
  * The BLEEP Evaluation
    * [Design Overview](0-Design-Overview.md)
-   * [Security Test](CONTRIBUTING.md)
+   * Security Test
      * [Sybil Attack](pull-requests.md)
      * [Erebus Attack](pull-requests.md)
      * [Eclipse Attack](pull-requests.md)
-   * [Performance Test](CONTRIBUTING.md)
+   * Performance Test
      * [Plugins](pull-requests.md)
      * [TPS](pull-requests.md)
      * [Latency](pull-requests.md)
