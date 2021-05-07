@@ -20,8 +20,7 @@ The docs contain important information about installing and using the BLEEP. Ple
      * [Eclipse Attack](pull-requests.md)
    * Performance Test
      * [Plugins](pull-requests.md)
-     * [TPS](pull-requests.md)
-     * [Latency](pull-requests.md)
+     * [TPS, Latency](pull-requests.md)
  * BLEEP Libraries
    * [P2P Network](pull-requests.md)
    * [Consensus Algorithm](pull-requests.md)
