@@ -24,5 +24,4 @@ The docs contain important information about installing and using the BLEEP. Ple
  * BLEEP Libraries
    * [P2P Network](pull-requests.md)
    * [Consensus Algorithm](pull-requests.md)
-   * [Utility](pull-requests.md)
  * Developer Guide (with CLion IDE)
