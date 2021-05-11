@@ -20,4 +20,4 @@ The docs contain important information about installing and using the BLEEP. Ple
    * Performance Test
      * [Plugins](https://github.com/kaistshadow/blockchain-sim/wiki/3.3.1-Plugins)
      * [TPS, Latency](https://github.com/kaistshadow/blockchain-sim/wiki/3.3.2-TPS,-Latency)
- * [Developer Guide (with CLion IDE)](https://github.com/kaistshadow/blockchain-sim/wiki/5-Developer-Guide-(with-CLion-IDE))
+ * [Developer Guide (with CLion IDE)](https://github.com/kaistshadow/blockchain-sim/wiki/4-Developer-Guide-(with-CLion-IDE))
