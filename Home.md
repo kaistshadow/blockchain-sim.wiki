@@ -4,21 +4,20 @@ The docs contain important information about installing and using the BLEEP. Ple
 
  * The BLEEP Introduction 
    * [Design Overview](https://github.com/kaistshadow/blockchain-sim/wiki/1.1-Design-Overview)
-   * [Background](2-Getting-Started-Tutorial.md)
-   * [Installation and Setup](1-Installation-and-Setup.md)
+   * [Background](https://github.com/kaistshadow/blockchain-sim/wiki/1.2-Background)
+   * [Installation and Setup](https://github.com/kaistshadow/blockchain-sim/wiki/1.3-Installation-and-Setup)
  * The BLEEP Emulation
-   * [Scenarios and Examples](CONTRIBUTING.md)
+   * [Scenarios and Examples](https://github.com/kaistshadow/blockchain-sim/wiki/2.1-Scenarios-and-Examples)
    * Emulation for Scalability Testing
-     * [Storage Sharing](coding-style.md)
-     * [Memory Sharing](pull-requests.md)
+     * [Memory Sharing](https://github.com/kaistshadow/blockchain-sim/wiki/2.2.1-Memory-Sharing)
    * [How to use GUI](pull-requests.md)
  * The BLEEP Evaluation
-   * [Design Overview](0-Design-Overview.md)
+   * [Design Overview](https://github.com/kaistshadow/blockchain-sim/wiki/3.1-Design-Overview)
    * Security Test
-     * [Sybil Attack](pull-requests.md)
-     * [Erebus Attack](pull-requests.md)
-     * [Eclipse Attack](pull-requests.md)
+     * [Sybil Attack](https://github.com/kaistshadow/blockchain-sim/wiki/3.2.1-Sybil-Attack)
+     * [Erebus Attack](https://github.com/kaistshadow/blockchain-sim/wiki/3.2.2-Erebus-Attack)
+     * [Eclipse Attack](https://github.com/kaistshadow/blockchain-sim/wiki/3.2.3-Eclipse-Attack)
    * Performance Test
-     * [Plugins](pull-requests.md)
-     * [TPS, Latency](pull-requests.md)
- * Developer Guide (with CLion IDE)
+     * [Plugins](https://github.com/kaistshadow/blockchain-sim/wiki/3.3.1-Plugins)
+     * [TPS, Latency](https://github.com/kaistshadow/blockchain-sim/wiki/3.3.2-TPS,-Latency)
+ * [Developer Guide (with CLion IDE)](https://github.com/kaistshadow/blockchain-sim/wiki/5-Developer-Guide-(with-CLion-IDE))
