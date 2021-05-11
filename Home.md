@@ -11,7 +11,7 @@ The docs contain important information about installing and using the BLEEP. Ple
    * Emulation for Scalability Testing
      * [Storage Sharing](coding-style.md)
      * [Memory Sharing](pull-requests.md)
-     * [GUI](pull-requests.md)
+   * [GUI](pull-requests.md)
  * The BLEEP Evaluation
    * [Design Overview](0-Design-Overview.md)
    * Security Test
