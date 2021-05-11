@@ -3,7 +3,7 @@
 The docs contain important information about installing and using the BLEEP. Please [open an issue](https://github.com/kaistshadow/blockchain-sim/issues/new/choose) if you notice something out of date, or fix it yourself if you can.
 
  * The BLEEP Introduction 
-   * [Design Overview](0-Design-Overview.md)
+   * [Design Overview](https://github.com/kaistshadow/blockchain-sim/wiki/1.1-Design-Overview)
    * [Background](2-Getting-Started-Tutorial.md)
    * [Installation and Setup](1-Installation-and-Setup.md)
  * The BLEEP Emulation
